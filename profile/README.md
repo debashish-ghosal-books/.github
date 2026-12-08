@@ -31,7 +31,7 @@ The AI-Native Engineering Manager's Field Manual is for engineering managers and
 - **Paperback ISBN:** 9798148343035
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HTYDWN6H](https://www.amazon.com/dp/B0HTYDWN6H)
-- **Companion repository:** not published yet
+- **Companion repository:** [github.com/debashish-ghosal-books/the-ai-native-engineering-managers-field-manual](https://github.com/debashish-ghosal-books/the-ai-native-engineering-managers-field-manual)
 
 #### The Agentic Delivery Playbook
 
@@ -48,7 +48,7 @@ The Agentic Delivery Playbook is an operating manual for directors and senior ma
 - **Paperback ISBN:** 9798148593003
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HTK7ZGN3](https://www.amazon.com/dp/B0HTK7ZGN3)
-- **Companion repository:** not published yet
+- **Companion repository:** [github.com/debashish-ghosal-books/the-agentic-delivery-playbook](https://github.com/debashish-ghosal-books/the-agentic-delivery-playbook)
 
 #### The New Engineering Ladder
 
@@ -65,7 +65,7 @@ The New Engineering Ladder sets out what each engineer owns once an agent writes
 - **Paperback ISBN:** 9798149236824
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HTVQW8DC](https://www.amazon.com/dp/B0HTVQW8DC)
-- **Companion repository:** not published yet
+- **Companion repository:** [github.com/debashish-ghosal-books/the-new-engineering-ladder](https://github.com/debashish-ghosal-books/the-new-engineering-ladder)
 
 ### Leadership
 
@@ -84,7 +84,7 @@ Leading Through the Cuts follows a layoff in the order it happens, from the week
 - **Paperback ISBN:** 9798149625154
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HV3CL76F](https://www.amazon.com/dp/B0HV3CL76F)
-- **Companion repository:** not published yet
+- **Companion repository:** [github.com/debashish-ghosal-books/leading-through-the-cuts](https://github.com/debashish-ghosal-books/leading-through-the-cuts)
 
 ## Using the Files
 
