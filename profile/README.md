@@ -88,4 +88,4 @@ Leading Through the Cuts follows a layoff in the order it happens, from the week
 
 ## Using the Files
 
-Each repository states its own license in its README and LICENSE file. Open an issue in a book's repository to report a problem with its files.
+Each repository states its own license in its README and LICENSE file. The text, author photo, and covers on this page: Copyright © 2026 Debashish Ghosal. All rights reserved. Open an issue in a book's repository to report a problem with its files.
