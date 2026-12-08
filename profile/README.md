@@ -18,29 +18,73 @@ All the books are on the author's Amazon page: [amazon.com/author/debashish.ghos
 
 #### The AI-Native Engineering Manager's Field Manual
 
-For engineering managers and senior engineering managers whose teams build with AI assistants and agents. It gives 165 plays across planning, design, code, test, review, release, and incident response, with scripts for the hard conversations.
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-native-em-field-manual.jpg" alt="Cover of The AI-Native Engineering Manager's Field Manual" width="160" align="left">
 
-[Amazon](https://www.amazon.com/dp/B0HTYDWN6H) · Companion repository: not published yet
+*Leading the Shift from Traditional Software Teams to Reliable AI-Native Delivery*
+
+The AI-Native Engineering Manager's Field Manual is for engineering managers and senior engineering managers whose teams build with AI assistants and agents. Review queues fill with large, plausible changes faster than anyone can read them. Junior engineers merge code they can't debug, and executives ask why more code hasn't meant more launches. The book starts with how you run your own week, then takes the change across planning, design, code, test, review, release, and incident response. It has 165 numbered plays, each written as What, Why, and How, and scripts for the hard conversations, such as Finance asking why you still need the headcount. Each chapter closes with a field card: what to start and stop, and a four-week rollout. The field kit adds a Monday audit, a pre-merge checklist, a calibration rubric, a pilot charter with kill criteria, and an incident template. The practices aren't tied to a vendor, so they still apply when you switch assistants.
+
+<br clear="left">
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 188 pages)
+- **E-book ASIN:** B0HTYDWN6H
+- **Paperback ISBN:** 9798148343035
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HTYDWN6H](https://www.amazon.com/dp/B0HTYDWN6H)
+- **Companion repository:** not published yet
 
 #### The Agentic Delivery Playbook
 
-For directors and senior managers who lead engineering managers, and for the VPs and CTOs they report to. It gives a 90-day plan for every area you lead, to get the code agents write into production sooner without giving up reliability.
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-agentic-delivery-playbook.jpg" alt="Cover of The Agentic Delivery Playbook" width="160" align="left">
 
-[Amazon](https://www.amazon.com/dp/B0HTK7ZGN3) · Companion repository: not published yet
+*An Operating Manual for Leaders of Engineering Organizations*
+
+The Agentic Delivery Playbook is an operating manual for directors and senior managers who lead engineering managers, and for the VPs and CTOs they report to. Your teams adopted AI coding agents, and the pull requests piled up while releases came no faster. The wait moved to code review, CI, integration, and the dates you give your VP. The book shows how to get the code agents write into production sooner on every team you lead without giving up reliability. You find where work waits with a five-stage audit and report AI cost and return in numbers finance accepts. You cap agent work at what your reviewers can check and commit to dates from P50 and P90 forecasts built on your own data. Pilots graduate or stop on their evidence. Each chapter ends with a 90-day plan and a brief for your VP or CTO. The back of the book has the checklists, templates, measurement scripts, and CI configurations your teams adapt.
+
+<br clear="left">
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 230 pages)
+- **E-book ASIN:** B0HTK7ZGN3
+- **Paperback ISBN:** 9798148593003
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HTK7ZGN3](https://www.amazon.com/dp/B0HTK7ZGN3)
+- **Companion repository:** not published yet
 
 #### The New Engineering Ladder
 
-For software engineers from Junior to Principal. It sets out the files, CI gates, and review habits each level owns once an agent writes the code, and how each role's week changes.
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-new-engineering-ladder.jpg" alt="Cover of The New Engineering Ladder" width="160" align="left">
 
-[Amazon](https://www.amazon.com/dp/B0HTVQW8DC) · Companion repository: not published yet
+*What Every Software Engineer Owns When AI Writes the Code, from Junior to Principal*
+
+The New Engineering Ladder sets out what each engineer owns once an agent writes the code, at every level of the individual contributor ladder from Junior to Principal. Senior engineers write a task spec before the agent starts and audit the diff with a six-point check. Staff engineers turn the review comments they keep repeating into agent rules and CI checks that refuse a merge when a rule breaks. Senior Staff engineers own model routing, per-session spending caps, an agent eval set, and the data boundaries that decide what an agent may read or send. Principal engineers delete code before generating more, and draw domains so a change doesn't cross a public interface. Each role chapter sets your old week beside a reworked one. QA, AppSec, and platform engineers get their own chapters, and engineering leaders get a scorecard, promotion rubric rows, and a 90-day rollout plan. A master appendix has templates, policies, CI workflows, and checklists to commit to your own repository.
+
+<br clear="left">
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 137 pages)
+- **E-book ASIN:** B0HTVQW8DC
+- **Paperback ISBN:** 9798149236824
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HTVQW8DC](https://www.amazon.com/dp/B0HTVQW8DC)
+- **Companion repository:** not published yet
 
 ### Leadership
 
 #### Leading Through the Cuts
 
-For technology leaders who lead a group through other managers and whose company is cutting. It follows a layoff from the week before the announcement to Day 90, with the steps and the words for each stage.
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/leading-through-the-cuts.jpg" alt="Cover of Leading Through the Cuts" width="160" align="left">
 
-[Amazon](https://www.amazon.com/dp/B0HV3CL76F) · Companion repository: not published yet
+*A Technology Leader's Guide to Layoffs, Reorgs, and Shifting Priorities*
+
+Leading Through the Cuts follows a layoff in the order it happens, from the week before the announcement to Day 90, and gives you the steps and the words to use at each stage. Before the announcement, you plan who takes over each departing person's on-call slots and admin rights. You and your boss agree which two to four commitments keep running while the rest pauses for two weeks. By Day 14 you agree what the group will keep, reduce, pause, and kill. By Day 30 you count the quarter plan by specialty, because the scarcest skill sets what the group can deliver. The scripts answer "Is my job safe?" without promising safety or guessing. Later chapters cover the managers who report to you, merging teams, a second round, and your own next step. Each chapter opens with an invented case, then gives the steps, the scripts, the pushback you will hear with an answer to each, and a checklist. Appendix A has twelve templates, from the handoff checklist to the monthly self-audit.
+
+<br clear="left">
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 121 pages)
+- **E-book ASIN:** B0HV3CL76F
+- **Paperback ISBN:** 9798149625154
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HV3CL76F](https://www.amazon.com/dp/B0HV3CL76F)
+- **Companion repository:** not published yet
 
 ## Using the Files
 
