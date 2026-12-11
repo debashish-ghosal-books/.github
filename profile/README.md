@@ -18,6 +18,9 @@ Newest first.
 
 #### The AI Value Stream Handbook
 
+> [!IMPORTANT]
+> **Coming in December 2026**
+
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-value-stream-handbook.jpg" alt="Cover of The AI Value Stream Handbook" width="160" align="left">
 
 *A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
