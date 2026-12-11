@@ -14,7 +14,54 @@ Companion repositories for the books by Debashish Ghosal. Each book gets its own
 
 All the books are on the author's Amazon page: [amazon.com/author/debashish.ghosal](https://www.amazon.com/author/debashish.ghosal)
 
-### Engineering and AI
+Newest first.
+
+#### The AI Value Stream Handbook
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-value-stream-handbook.jpg" alt="Cover of The AI Value Stream Handbook" width="160" align="left">
+
+*A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
+
+The AI Value Stream Handbook is for IT engineering leaders and process owners. AI tools often speed up one step of a workflow while the customer's wait stays the same, because most of a workflow's lead time is waiting between steps. The book teaches value stream mapping for service and back-office work, then shows how to rank the waits by hours and fix each one with the cheapest change that removes it. Often that change is a rule, and AI goes to the waits that come from messy input. Twelve worked cases, from an access request to a job application, show the method, and a closing chapter shows how to pilot a change and measure it across the whole workflow.
+
+<br clear="left">
+
+- **Status:** Coming December 2026
+- **Formats:** Kindle e-book and paperback
+
+#### Leading Through the Cuts
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/leading-through-the-cuts.jpg" alt="Cover of Leading Through the Cuts" width="160" align="left">
+
+*A Technology Leader's Guide to Layoffs, Reorgs, and Shifting Priorities*
+
+Leading Through the Cuts follows a layoff in the order it happens, from the week before the announcement to Day 90, and gives you the steps and the words to use at each stage. Before the announcement, you plan who takes over each departing person's on-call slots and admin rights. You and your boss agree which two to four commitments keep running while the rest pauses for two weeks. By Day 14 you agree what the group will keep, reduce, pause, and kill. By Day 30 you count the quarter plan by specialty, because the scarcest skill sets what the group can deliver. The scripts answer "Is my job safe?" without promising safety or guessing. Later chapters cover the managers who report to you, merging teams, a second round, and your own next step. Each chapter opens with an invented case, then gives the steps, the scripts, the pushback you will hear with an answer to each, and a checklist. Appendix A has twelve templates, from the handoff checklist to the monthly self-audit.
+
+<br clear="left">
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 121 pages)
+- **E-book ASIN:** B0HV3CL76F
+- **Paperback ISBN:** 9798149625154
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HV3CL76F](https://www.amazon.com/dp/B0HV3CL76F)
+- **Companion repository:** [github.com/debashish-ghosal-books/leading-through-the-cuts](https://github.com/debashish-ghosal-books/leading-through-the-cuts)
+
+#### The New Engineering Ladder
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-new-engineering-ladder.jpg" alt="Cover of The New Engineering Ladder" width="160" align="left">
+
+*What Every Software Engineer Owns When AI Writes the Code, from Junior to Principal*
+
+The New Engineering Ladder sets out what each engineer owns once an agent writes the code, at every level of the individual contributor ladder from Junior to Principal. Senior engineers write a task spec before the agent starts and audit the diff with a six-point check. Staff engineers turn the review comments they keep repeating into agent rules and CI checks that refuse a merge when a rule breaks. Senior Staff engineers own model routing, per-session spending caps, an agent eval set, and the data boundaries that decide what an agent may read or send. Principal engineers delete code before generating more, and draw domains so a change doesn't cross a public interface. Each role chapter sets your old week beside a reworked one. QA, AppSec, and platform engineers get their own chapters, and engineering leaders get a scorecard, promotion rubric rows, and a 90-day rollout plan. A master appendix has templates, policies, CI workflows, and checklists to commit to your own repository.
+
+<br clear="left">
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 137 pages)
+- **E-book ASIN:** B0HTVQW8DC
+- **Paperback ISBN:** 9798149236824
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HTVQW8DC](https://www.amazon.com/dp/B0HTVQW8DC)
+- **Companion repository:** [github.com/debashish-ghosal-books/the-new-engineering-ladder](https://github.com/debashish-ghosal-books/the-new-engineering-ladder)
 
 #### The AI-Native Engineering Manager's Field Manual
 
@@ -49,55 +96,6 @@ The Agentic Delivery Playbook is an operating manual for directors and senior ma
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HTK7ZGN3](https://www.amazon.com/dp/B0HTK7ZGN3)
 - **Companion repository:** [github.com/debashish-ghosal-books/the-agentic-delivery-playbook](https://github.com/debashish-ghosal-books/the-agentic-delivery-playbook)
-
-#### The New Engineering Ladder
-
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-new-engineering-ladder.jpg" alt="Cover of The New Engineering Ladder" width="160" align="left">
-
-*What Every Software Engineer Owns When AI Writes the Code, from Junior to Principal*
-
-The New Engineering Ladder sets out what each engineer owns once an agent writes the code, at every level of the individual contributor ladder from Junior to Principal. Senior engineers write a task spec before the agent starts and audit the diff with a six-point check. Staff engineers turn the review comments they keep repeating into agent rules and CI checks that refuse a merge when a rule breaks. Senior Staff engineers own model routing, per-session spending caps, an agent eval set, and the data boundaries that decide what an agent may read or send. Principal engineers delete code before generating more, and draw domains so a change doesn't cross a public interface. Each role chapter sets your old week beside a reworked one. QA, AppSec, and platform engineers get their own chapters, and engineering leaders get a scorecard, promotion rubric rows, and a 90-day rollout plan. A master appendix has templates, policies, CI workflows, and checklists to commit to your own repository.
-
-<br clear="left">
-
-- **Formats:** Kindle e-book and paperback (6 x 9 in, 137 pages)
-- **E-book ASIN:** B0HTVQW8DC
-- **Paperback ISBN:** 9798149236824
-- **Published:** December 2026
-- **Amazon:** [amazon.com/dp/B0HTVQW8DC](https://www.amazon.com/dp/B0HTVQW8DC)
-- **Companion repository:** [github.com/debashish-ghosal-books/the-new-engineering-ladder](https://github.com/debashish-ghosal-books/the-new-engineering-ladder)
-
-#### The AI Value Stream Handbook
-
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-value-stream-handbook.jpg" alt="Cover of The AI Value Stream Handbook" width="160" align="left">
-
-*A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
-
-The AI Value Stream Handbook is for IT engineering leaders and process owners. AI tools often speed up one step of a workflow while the customer's wait stays the same, because most of a workflow's lead time is waiting between steps. The book teaches value stream mapping for service and back-office work, then shows how to rank the waits by hours and fix each one with the cheapest change that removes it. Often that change is a rule, and AI goes to the waits that come from messy input. Twelve worked cases, from an access request to a job application, show the method, and a closing chapter shows how to pilot a change and measure it across the whole workflow.
-
-<br clear="left">
-
-- **Status:** Coming December 2026
-- **Formats:** Kindle e-book and paperback
-
-### Leadership
-
-#### Leading Through the Cuts
-
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/leading-through-the-cuts.jpg" alt="Cover of Leading Through the Cuts" width="160" align="left">
-
-*A Technology Leader's Guide to Layoffs, Reorgs, and Shifting Priorities*
-
-Leading Through the Cuts follows a layoff in the order it happens, from the week before the announcement to Day 90, and gives you the steps and the words to use at each stage. Before the announcement, you plan who takes over each departing person's on-call slots and admin rights. You and your boss agree which two to four commitments keep running while the rest pauses for two weeks. By Day 14 you agree what the group will keep, reduce, pause, and kill. By Day 30 you count the quarter plan by specialty, because the scarcest skill sets what the group can deliver. The scripts answer "Is my job safe?" without promising safety or guessing. Later chapters cover the managers who report to you, merging teams, a second round, and your own next step. Each chapter opens with an invented case, then gives the steps, the scripts, the pushback you will hear with an answer to each, and a checklist. Appendix A has twelve templates, from the handoff checklist to the monthly self-audit.
-
-<br clear="left">
-
-- **Formats:** Kindle e-book and paperback (6 x 9 in, 121 pages)
-- **E-book ASIN:** B0HV3CL76F
-- **Paperback ISBN:** 9798149625154
-- **Published:** December 2026
-- **Amazon:** [amazon.com/dp/B0HV3CL76F](https://www.amazon.com/dp/B0HV3CL76F)
-- **Companion repository:** [github.com/debashish-ghosal-books/leading-through-the-cuts](https://github.com/debashish-ghosal-books/leading-through-the-cuts)
 
 ## Using the Files
 
