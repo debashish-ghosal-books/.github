@@ -16,6 +16,22 @@ All the books are on the author's Amazon page: [amazon.com/author/debashish.ghos
 
 Newest first.
 
+#### AI Agent Patterns for Software Delivery
+
+> [!IMPORTANT]
+> **Coming in January 2027**
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-agent-patterns-for-software-delivery.jpg" alt="Cover of AI Agent Patterns for Software Delivery" width="160" align="left">
+
+*10 Patterns and 30 Workflows That Remove the Waits Across Product, Engineering, Security, and SRE*
+
+AI Agent Patterns for Software Delivery is for product managers, engineers and architects, quality engineers, DevOps and platform engineers, security engineers, SREs, and the leaders who decide which waits to remove first. The waits a value stream map finds in software delivery repeat from team to team, and the agent workflows that remove them are built from a small set of patterns. The book teaches ten of those patterns, then shows for thirty delivery workflows which patterns each one combines, how much autonomy to grant it, and which deterministic checks stop it when it goes wrong. Everyone reads Part I, and in Part II each reader starts with their own function's chapter.
+
+<br clear="left">
+
+- **Status:** Coming January 2027
+- **Formats:** Kindle e-book and paperback
+
 #### The AI Value Stream Handbook
 
 > [!IMPORTANT]
