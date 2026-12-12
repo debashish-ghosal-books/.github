@@ -41,7 +41,7 @@ AI Agent Patterns for Software Delivery is for product managers, engineers and a
 
 *A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
 
-The AI Value Stream Handbook is for IT engineering leaders and process owners. AI tools often speed up one step of a workflow while the customer's wait stays the same, because most of a workflow's lead time is waiting between steps. The book teaches value stream mapping for service and back-office work, then shows how to rank the waits by hours and fix each one with the cheapest change that removes it. Often that change is a rule, and AI goes to the waits that come from messy input. Twelve worked cases, from an access request to a job application, show the method, and a closing chapter shows how to pilot a change and measure it across the whole workflow.
+The AI Value Stream Handbook is for IT engineering leaders and process owners. AI tools often speed up one step of a workflow while the customer's wait stays the same, because most of a workflow's lead time is waiting between steps. The book teaches value stream mapping for service and back-office work, then shows how to rank the waits by hours and fix each one with the cheapest change that removes it. Often that change is a rule, and AI goes to the waits that come from messy input. Twelve worked cases, from a billing credit to a job application, show the method, and a closing chapter shows how to pilot a change and measure it across the whole workflow.
 
 <br clear="left">
 
