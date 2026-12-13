@@ -18,7 +18,7 @@ Newest first.
 
 #### AI Agent Patterns for Software Delivery
 
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-agent-patterns-for-software-delivery.jpg" alt="Cover of AI Agent Patterns for Software Delivery" width="160" align="left">
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-agent-patterns-for-software-delivery.jpg?v=2" alt="Cover of AI Agent Patterns for Software Delivery" width="160" align="left">
 
 *10 Patterns and 20 Workflows That Remove the Waits Across Product, Engineering, Security, and SRE*
 
@@ -33,7 +33,7 @@ AI Agent Patterns for Software Delivery is for product managers, engineers and a
 
 #### The AI Value Stream Handbook
 
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-value-stream-handbook.jpg" alt="Cover of The AI Value Stream Handbook" width="160" align="left">
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-value-stream-handbook.jpg?v=2" alt="Cover of The AI Value Stream Handbook" width="160" align="left">
 
 *A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
 
