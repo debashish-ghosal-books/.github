@@ -18,9 +18,6 @@ Newest first.
 
 #### AI Agent Patterns for Software Delivery
 
-> [!IMPORTANT]
-> **Coming in December 2026**
-
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-agent-patterns-for-software-delivery.jpg" alt="Cover of AI Agent Patterns for Software Delivery" width="160" align="left">
 
 *10 Patterns and 20 Workflows That Remove the Waits Across Product, Engineering, Security, and SRE*
@@ -29,8 +26,10 @@ AI Agent Patterns for Software Delivery is for product managers, engineers and a
 
 <br clear="left">
 
-- **Status:** Coming December 2026
-- **Formats:** Kindle e-book and paperback
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 274 pages)
+- **Paperback ISBN:** 9798152126570
+- **Published:** December 2026
+- **Companion repository:** [github.com/debashish-ghosal-books/ai-agent-patterns-for-software-delivery](https://github.com/debashish-ghosal-books/ai-agent-patterns-for-software-delivery)
 
 #### The AI Value Stream Handbook
 
