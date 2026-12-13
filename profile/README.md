@@ -19,7 +19,7 @@ Newest first.
 #### AI Agent Patterns for Software Delivery
 
 > [!IMPORTANT]
-> **Coming in January 2027**
+> **Coming in December 2026**
 
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-agent-patterns-for-software-delivery.jpg" alt="Cover of AI Agent Patterns for Software Delivery" width="160" align="left">
 
@@ -29,13 +29,10 @@ AI Agent Patterns for Software Delivery is for product managers, engineers and a
 
 <br clear="left">
 
-- **Status:** Coming January 2027
+- **Status:** Coming December 2026
 - **Formats:** Kindle e-book and paperback
 
 #### The AI Value Stream Handbook
-
-> [!IMPORTANT]
-> **Coming in January 2027**
 
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-value-stream-handbook.jpg" alt="Cover of The AI Value Stream Handbook" width="160" align="left">
 
@@ -45,8 +42,10 @@ The AI Value Stream Handbook is for IT engineering leaders and process owners. A
 
 <br clear="left">
 
-- **Status:** Coming January 2027
-- **Formats:** Kindle e-book and paperback
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 295 pages)
+- **Paperback ISBN:** 9798152103762
+- **Published:** December 2026
+- **Companion repository:** [github.com/debashish-ghosal-books/the-ai-value-stream-handbook](https://github.com/debashish-ghosal-books/the-ai-value-stream-handbook)
 
 #### Leading Through the Cuts
 
