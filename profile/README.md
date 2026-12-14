@@ -21,7 +21,7 @@ Newest first.
 > [!IMPORTANT]
 > **Coming in January 2027**
 
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-forward-deployed-engineering-field-manual.jpg" alt="Cover of The Forward Deployed Engineering Field Manual" width="160" align="left">
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-forward-deployed-engineering-field-manual.jpg?v=2" alt="Cover of The Forward Deployed Engineering Field Manual" width="160" align="left">
 
 *Readying Engineers, Their Company, and Their Customers to Take AI from 0 to 1 Together*
 
