@@ -23,7 +23,7 @@ Newest first.
 
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-native-tpm-field-manual.jpg" alt="Cover of The AI-Native Technical Program Manager's Field Manual" width="160" align="left">
 
-*Program and Release Management in the PMO When Teams Build with AI and Ship AI Features*
+*Program and Release Management in the PMO When Teams Build with AI and Ship Products*
 
 The AI-Native Technical Program Manager's Field Manual is for technical program managers, program and project managers, release managers, release engineers, and the platform leads who run the build and deploy pipeline. Engineering teams now write code much faster with AI assistants and agents, yet launch dates stay close to where they were, because programs still wait on unsigned specs, interface changes between teams, release trains, reviews, and app stores. The book covers both ends of delivery, before the build and after it, and the release of AI features themselves: prompts, models, evaluations, and the day a provider retires a model. It has 150 numbered plays, each written as What, Why, and How, that say what people do and what agents do, with scripts for the hard conversations and a field card at the end of each chapter. Where a play meets the engineering side of a handoff, it points to the matching play in The AI-Native Engineering Manager's Field Manual.
 
