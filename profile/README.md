@@ -16,6 +16,22 @@ All the books are on the author's Amazon page: [amazon.com/author/debashish.ghos
 
 Newest first.
 
+#### The Forward Deployed Engineering Field Manual
+
+> [!IMPORTANT]
+> **Coming in January 2027**
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-forward-deployed-engineering-field-manual.jpg" alt="Cover of The Forward Deployed Engineering Field Manual" width="160" align="left">
+
+*Readying Engineers, Their Company, and Their Customers to Take AI from 0 to 1 Together*
+
+The Forward Deployed Engineering Field Manual is for engineers moving into forward deployed work, the leaders of the companies that send them, and the sponsors and teams at the customers that receive them. A customer can buy a capable AI product, sit through a good demo, and still have nobody using it in daily work. The book follows one engagement from 0 to 1: what the customer readies before the first day, what the sending company commits, and how the engineer finds the problem, gets the customer to define what correct means, puts a first slice into daily use, says what the system will get wrong, and hands it to a team that runs it without them. Five invented cases show the method, from a bank's loan files to an insurer's storm season, and checklists for the first 90 days give each of the three parties its own list.
+
+<br clear="left">
+
+- **Status:** Coming January 2027
+- **Formats:** Kindle e-book and paperback
+
 #### The AI-Native Technical Program Manager's Field Manual
 
 > [!IMPORTANT]
