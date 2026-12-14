@@ -45,6 +45,7 @@ AI Agent Patterns for Software Delivery is for product managers, engineers and a
 - **Formats:** Kindle e-book and paperback (6 x 9 in, 274 pages)
 - **E-book ASIN:** B0HTKD3K5B
 - **Paperback ISBN:** 9798152126570
+- **Paperback ASIN:** B0HW19PY72 ([amazon.com/dp/B0HW19PY72](https://www.amazon.com/dp/B0HW19PY72))
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HTKD3K5B](https://www.amazon.com/dp/B0HTKD3K5B)
 - **Companion repository:** [github.com/debashish-ghosal-books/ai-agent-patterns-for-software-delivery](https://github.com/debashish-ghosal-books/ai-agent-patterns-for-software-delivery)
@@ -62,6 +63,7 @@ The AI Value Stream Handbook is for IT engineering leaders and process owners. A
 - **Formats:** Kindle e-book and paperback (6 x 9 in, 295 pages)
 - **E-book ASIN:** B0HVYR4M87
 - **Paperback ISBN:** 9798152103762
+- **Paperback ASIN:** B0HW1467MX ([amazon.com/dp/B0HW1467MX](https://www.amazon.com/dp/B0HW1467MX))
 - **Published:** December 2026
 - **Amazon:** [amazon.com/dp/B0HVYR4M87](https://www.amazon.com/dp/B0HVYR4M87)
 - **Companion repository:** [github.com/debashish-ghosal-books/the-ai-value-stream-handbook](https://github.com/debashish-ghosal-books/the-ai-value-stream-handbook)
