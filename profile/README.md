@@ -16,6 +16,22 @@ All the books are on the author's Amazon page: [amazon.com/author/debashish.ghos
 
 Newest first.
 
+#### The AI Adoption Playbook
+
+> [!IMPORTANT]
+> **Coming in January 2027**
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/the-ai-adoption-playbook.jpg" alt="Cover of The AI Adoption Playbook" width="160" align="left">
+
+*How CTOs and CIOs Partner to Take Technology Organizations from Zero to Daily Use*
+
+The AI Adoption Playbook is for CTOs and the CIOs who partner with them. A company can buy AI licenses for every engineer and still be unable to tell its board what changed. The book takes a technology organization from zero to daily use in three stages: make AI safe to try, make it part of daily work, then let agents act where the evidence supports it. It covers who decides what, the rollout and its gates, the architecture and build or buy choices, what to tell engineers about their jobs, the scorecard, the return calculation, and the board readout. Each of the 16 chapters says who decides and what to do on Monday. The appendices include a 12-month plan, a board memo template, and an ROI calculator.
+
+<br clear="left">
+
+- **Status:** Coming January 2027
+- **Formats:** Kindle e-book and paperback
+
 #### The Forward Deployed Engineering Field Manual
 
 > [!IMPORTANT]
