@@ -19,9 +19,9 @@ Newest first.
 #### AI for Beginners, Vol. 1: Just Ask Better
 
 > [!IMPORTANT]
-> **Coming soon**
+> **Coming in February 2027**
 
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-for-beginners-vol-1.jpg" alt="Cover of AI for Beginners, Vol. 1: Just Ask Better" width="160" align="left">
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-for-beginners-vol-1.jpg?v=2" alt="Cover of AI for Beginners, Vol. 1: Just Ask Better" width="160" align="left">
 
 *Stop Guessing, Ask Better: 300+ Ready-to-Use AI Chat Prompts for Work, Writing, Planning, and Everyday Life*
 
@@ -29,14 +29,14 @@ AI for Beginners, Vol. 1 is for people who want real help from AI chat without b
 
 <br clear="left">
 
-- **Status:** Coming soon
+- **Status:** Coming February 2027
 
 #### AI for Beginners, Vol. 2: Beyond Prompts
 
 > [!IMPORTANT]
-> **Coming soon**
+> **Coming in February 2027**
 
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-for-beginners-vol-2.jpg" alt="Cover of AI for Beginners, Vol. 2: Beyond Prompts" width="160" align="left">
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-for-beginners-vol-2.jpg?v=2" alt="Cover of AI for Beginners, Vol. 2: Beyond Prompts" width="160" align="left">
 
 *A Non-Technical Template Playbook for Knowledge Workers, Managers, and Creators*
 
@@ -44,7 +44,7 @@ AI for Beginners, Vol. 2 follows Vol. 1 and is for knowledge workers, managers, 
 
 <br clear="left">
 
-- **Status:** Coming soon
+- **Status:** Coming February 2027
 
 #### The AI Adoption Playbook
 
