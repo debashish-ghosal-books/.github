@@ -16,6 +16,36 @@ All the books are on the author's Amazon page: [amazon.com/author/debashish.ghos
 
 Newest first.
 
+#### AI for Beginners, Vol. 1: Just Ask Better
+
+> [!IMPORTANT]
+> **Coming soon**
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-for-beginners-vol-1.jpg" alt="Cover of AI for Beginners, Vol. 1: Just Ask Better" width="160" align="left">
+
+*Stop Guessing, Ask Better: 300+ Ready-to-Use AI Chat Prompts for Work, Writing, Planning, and Everyday Life*
+
+AI for Beginners, Vol. 1 is for people who want real help from AI chat without becoming tech experts. A one-line request often gets a stiff, generic reply, because the chat has to guess who it is for and what matters. The book teaches a four-part way of asking (context, task, rules, and format), five guardrail phrases that stop guessing and cut filler, and a three-round rhythm for bigger jobs. Then it gives more than 300 copy-paste prompts across 25 areas of work and life, including email, meetings, managing people, money, cooking, travel, and home. It closes with a ten-prompt starter kit, and the appendices have a desk cheat sheet and a personal context card you fill in once.
+
+<br clear="left">
+
+- **Status:** Coming soon
+
+#### AI for Beginners, Vol. 2: Beyond Prompts
+
+> [!IMPORTANT]
+> **Coming soon**
+
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/covers/ai-for-beginners-vol-2.jpg" alt="Cover of AI for Beginners, Vol. 2: Beyond Prompts" width="160" align="left">
+
+*A Non-Technical Template Playbook for Knowledge Workers, Managers, and Creators*
+
+AI for Beginners, Vol. 2 follows Vol. 1 and is for knowledge workers, managers, and creators who do the same jobs again and again. It shows how to turn a request that worked once into a template you fill in and run again, with your rules already written in. It covers a four-step routine, two-step chains with a pause to check, and templates for notes and research, one-on-ones and status updates, and ideas and drafts. Later chapters cover fitting the templates to your own voice, catching made-up facts, keeping private details out, and a weekly tune-up, and the last chapter is a 14-day habit plan. No code is needed, and the templates are written for any AI chat tool.
+
+<br clear="left">
+
+- **Status:** Coming soon
+
 #### The AI Adoption Playbook
 
 > [!IMPORTANT]
