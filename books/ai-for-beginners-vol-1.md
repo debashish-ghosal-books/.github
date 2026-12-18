@@ -5,7 +5,7 @@
 # AI for Beginners, Vol. 1: Just Ask Better
 
 > [!IMPORTANT]
-> **Coming in February 2027**
+> **Coming in December 2026**
 
 <img src="../profile/covers/ai-for-beginners-vol-1.jpg" alt="Cover of AI for Beginners, Vol. 1: Just Ask Better" width="240" align="right">
 
