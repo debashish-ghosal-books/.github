@@ -5,7 +5,7 @@
 # AI for Beginners, Vol. 2: Beyond Prompts
 
 > [!IMPORTANT]
-> **Coming in February 2027**
+> **Coming in January 2027**
 
 <img src="../profile/covers/ai-for-beginners-vol-2.jpg" alt="Cover of AI for Beginners, Vol. 2: Beyond Prompts" width="240" align="right">
 
