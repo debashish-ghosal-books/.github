@@ -15,5 +15,5 @@ AI for Beginners, Vol. 2 follows Vol. 1 and is for knowledge workers, managers, 
 - **Paperback ISBN:** 9798154650325
 - **Paperback ASIN:** B0HX1CMFX1
 - **Published:** December 2026
-- **Amazon:** [Debashish Ghosal's author page](https://www.amazon.com/author/debashish.ghosal)
+- **Amazon:** [amazon.com/dp/B0HX1F2PLH](https://www.amazon.com/dp/B0HX1F2PLH)
 - **Companion repository:** [github.com/debashish-ghosal-books/ai-for-beginners-vol-2](https://github.com/debashish-ghosal-books/ai-for-beginners-vol-2)

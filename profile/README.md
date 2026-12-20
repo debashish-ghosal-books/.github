@@ -72,7 +72,7 @@
 | [The Forward Deployed Engineering Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-forward-deployed-engineering-field-manual.md) | Leaders and teams | January 2027 |
 | [The AI Adoption Playbook](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-adoption-playbook.md) | Leaders and teams | January 2027 |
 | [AI for Beginners, Vol. 1: Just Ask Better](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-1.md) | Everyday AI | [Out now](https://www.amazon.com/dp/B0HX1DDZV7) |
-| [AI for Beginners, Vol. 2: Beyond Prompts](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-2.md) | Everyday AI | [Out now](https://www.amazon.com/author/debashish.ghosal) |
+| [AI for Beginners, Vol. 2: Beyond Prompts](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-2.md) | Everyday AI | [Out now](https://www.amazon.com/dp/B0HX1F2PLH) |
 | [So That's How AI Works!](https://github.com/debashish-ghosal-books/.github/blob/main/books/how-ai-works.md) | Everyday AI | In the works |
 | [Safe and Savvy with AI](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-scams-and-safety.md) | Everyday AI | In the works |
 | [AI at the Kitchen Table](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-parents.md) | Everyday AI | In the works |
