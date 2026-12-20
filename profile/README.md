@@ -40,11 +40,11 @@
 
 <a name="everyday"></a>
 
-<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/shelf-everyday.png?v=c9f52bdb" width="100%" alt="Everyday AI">
+<img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/shelf-everyday.png?v=395673f3" width="100%" alt="Everyday AI">
 
 <p align="center">
 <a href="https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-1.md"><img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/cards/ai-for-beginners-vol-1.webp?v=39dd075f" width="158" alt="AI for Beginners, Vol. 1: Just Ask Better (December 2026)" title="AI for Beginners, Vol. 1: Just Ask Better"></a>
-<a href="https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-2.md"><img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/cards/ai-for-beginners-vol-2.webp?v=bb3bab73" width="158" alt="AI for Beginners, Vol. 2: Beyond Prompts (January 2027)" title="AI for Beginners, Vol. 2: Beyond Prompts"></a>
+<a href="https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-2.md"><img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/cards/ai-for-beginners-vol-2.webp?v=28ff352e" width="158" alt="AI for Beginners, Vol. 2: Beyond Prompts (December 2026)" title="AI for Beginners, Vol. 2: Beyond Prompts"></a>
 <a href="https://github.com/debashish-ghosal-books/.github/blob/main/books/how-ai-works.md"><img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/cards/how-ai-works.webp?v=4623d6e7" width="158" alt="So That's How AI Works! (In the works)" title="So That's How AI Works!"></a>
 <a href="https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-scams-and-safety.md"><img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/cards/ai-scams-and-safety.webp?v=cb4ad5b6" width="158" alt="Safe and Savvy with AI (In the works)" title="Safe and Savvy with AI"></a>
 <a href="https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-parents.md"><img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/img/cards/ai-for-parents.webp?v=2279b901" width="158" alt="AI at the Kitchen Table (In the works)" title="AI at the Kitchen Table"></a>
@@ -72,7 +72,7 @@
 | [The Forward Deployed Engineering Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-forward-deployed-engineering-field-manual.md) | Leaders and teams | January 2027 |
 | [The AI Adoption Playbook](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-adoption-playbook.md) | Leaders and teams | January 2027 |
 | [AI for Beginners, Vol. 1: Just Ask Better](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-1.md) | Everyday AI | December 2026 |
-| [AI for Beginners, Vol. 2: Beyond Prompts](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-2.md) | Everyday AI | January 2027 |
+| [AI for Beginners, Vol. 2: Beyond Prompts](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-2.md) | Everyday AI | December 2026 |
 | [So That's How AI Works!](https://github.com/debashish-ghosal-books/.github/blob/main/books/how-ai-works.md) | Everyday AI | In the works |
 | [Safe and Savvy with AI](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-scams-and-safety.md) | Everyday AI | In the works |
 | [AI at the Kitchen Table](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-parents.md) | Everyday AI | In the works |
