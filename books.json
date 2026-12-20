@@ -199,22 +199,35 @@
       "title": "AI for Beginners, Vol. 1: Just Ask Better",
       "subtitle": "Stop Guessing, Ask Better: 300+ Ready-to-Use AI Chat Prompts for Work, Writing, Planning, and Everyday Life",
       "shelf": "everyday",
-      "release": "2026-12",
+      "release": "out",
       "spine": "#ff7f1f",
-      "amazon": null,
-      "description": "AI for Beginners, Vol. 1 is for people who want real help from AI chat without becoming tech experts. A one-line request often gets a stiff, generic reply, because the chat has to guess who it is for and what matters. The book teaches a four-part way of asking (context, task, rules, and format), five guardrail phrases that stop guessing and cut filler, and a three-round rhythm for bigger jobs. Then it gives more than 300 copy-paste prompts across 25 areas of work and life, including email, meetings, managing people, money, cooking, travel, and home. It closes with a ten-prompt starter kit, and the appendices have a desk cheat sheet and a personal context card you fill in once.",
-      "details": []
+      "amazon": "https://www.amazon.com/dp/B0HX1DDZV7",
+      "description": "AI for Beginners, Vol. 1 is for people who want real help from AI chat without becoming tech experts. A one-line request often gets a stiff, generic reply, because the chat has to guess who it is for and what matters. The book teaches a four-part way of asking (context, task, rules, and format), five guardrail phrases that stop guessing and cut filler, and a three-round rhythm for bigger jobs. Then it gives more than 300 copy-paste prompts across 30 areas of work and life, including email, meetings, managing people, money, cooking, travel, and home. It closes with a ten-prompt starter kit, and the appendices have a desk cheat sheet and a personal context card you fill in once.",
+      "details": [
+        "- **Formats:** Kindle e-book and paperback (6 x 9 in, 428 pages)",
+        "- **E-book ASIN:** B0HX1DDZV7",
+        "- **Paperback ISBN:** 9798154639573",
+        "- **Published:** December 2026",
+        "- **Amazon:** [amazon.com/dp/B0HX1DDZV7](https://www.amazon.com/dp/B0HX1DDZV7)",
+        "- **Companion repository:** [github.com/debashish-ghosal-books/ai-for-beginners-vol-1](https://github.com/debashish-ghosal-books/ai-for-beginners-vol-1)"
+      ]
     },
     {
       "slug": "ai-for-beginners-vol-2",
       "title": "AI for Beginners, Vol. 2: Beyond Prompts",
       "subtitle": "A Non-Technical Template Playbook for Knowledge Workers, Managers, and Creators",
       "shelf": "everyday",
-      "release": "2026-12",
+      "release": "out",
       "spine": "#14cfb9",
-      "amazon": null,
+      "amazon": "https://www.amazon.com/author/debashish.ghosal",
       "description": "AI for Beginners, Vol. 2 follows Vol. 1 and is for knowledge workers, managers, and creators who do the same jobs again and again. It shows how to turn a request that worked once into a template you fill in and run again, with your rules already written in. It covers a four-step routine, two-step chains with a pause to check, and templates for notes and research, one-on-ones and status updates, and ideas and drafts. Later chapters cover fitting the templates to your own voice, catching made-up facts, keeping private details out, and a weekly tune-up, and the last chapter is a 14-day habit plan. No code is needed, and the templates are written for any AI chat tool.",
-      "details": []
+      "details": [
+        "- **Formats:** Kindle e-book and paperback (6 x 9 in, 149 pages)",
+        "- **Paperback ISBN:** 9798154650325",
+        "- **Published:** December 2026",
+        "- **Amazon:** [Debashish Ghosal's author page](https://www.amazon.com/author/debashish.ghosal)",
+        "- **Companion repository:** [github.com/debashish-ghosal-books/ai-for-beginners-vol-2](https://github.com/debashish-ghosal-books/ai-for-beginners-vol-2)"
+      ]
     },
     {
       "slug": "how-ai-works",

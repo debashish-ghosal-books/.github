@@ -4,11 +4,14 @@
 
 # AI for Beginners, Vol. 2: Beyond Prompts
 
-> [!IMPORTANT]
-> **Coming in December 2026**
-
 <img src="../profile/covers/ai-for-beginners-vol-2.jpg" alt="Cover of AI for Beginners, Vol. 2: Beyond Prompts" width="240" align="right">
 
 *A Non-Technical Template Playbook for Knowledge Workers, Managers, and Creators*
 
 AI for Beginners, Vol. 2 follows Vol. 1 and is for knowledge workers, managers, and creators who do the same jobs again and again. It shows how to turn a request that worked once into a template you fill in and run again, with your rules already written in. It covers a four-step routine, two-step chains with a pause to check, and templates for notes and research, one-on-ones and status updates, and ideas and drafts. Later chapters cover fitting the templates to your own voice, catching made-up facts, keeping private details out, and a weekly tune-up, and the last chapter is a 14-day habit plan. No code is needed, and the templates are written for any AI chat tool.
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 149 pages)
+- **Paperback ISBN:** 9798154650325
+- **Published:** December 2026
+- **Amazon:** [Debashish Ghosal's author page](https://www.amazon.com/author/debashish.ghosal)
+- **Companion repository:** [github.com/debashish-ghosal-books/ai-for-beginners-vol-2](https://github.com/debashish-ghosal-books/ai-for-beginners-vol-2)

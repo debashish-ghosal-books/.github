@@ -4,11 +4,15 @@
 
 # AI for Beginners, Vol. 1: Just Ask Better
 
-> [!IMPORTANT]
-> **Coming in December 2026**
-
 <img src="../profile/covers/ai-for-beginners-vol-1.jpg" alt="Cover of AI for Beginners, Vol. 1: Just Ask Better" width="240" align="right">
 
 *Stop Guessing, Ask Better: 300+ Ready-to-Use AI Chat Prompts for Work, Writing, Planning, and Everyday Life*
 
-AI for Beginners, Vol. 1 is for people who want real help from AI chat without becoming tech experts. A one-line request often gets a stiff, generic reply, because the chat has to guess who it is for and what matters. The book teaches a four-part way of asking (context, task, rules, and format), five guardrail phrases that stop guessing and cut filler, and a three-round rhythm for bigger jobs. Then it gives more than 300 copy-paste prompts across 25 areas of work and life, including email, meetings, managing people, money, cooking, travel, and home. It closes with a ten-prompt starter kit, and the appendices have a desk cheat sheet and a personal context card you fill in once.
+AI for Beginners, Vol. 1 is for people who want real help from AI chat without becoming tech experts. A one-line request often gets a stiff, generic reply, because the chat has to guess who it is for and what matters. The book teaches a four-part way of asking (context, task, rules, and format), five guardrail phrases that stop guessing and cut filler, and a three-round rhythm for bigger jobs. Then it gives more than 300 copy-paste prompts across 30 areas of work and life, including email, meetings, managing people, money, cooking, travel, and home. It closes with a ten-prompt starter kit, and the appendices have a desk cheat sheet and a personal context card you fill in once.
+
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 428 pages)
+- **E-book ASIN:** B0HX1DDZV7
+- **Paperback ISBN:** 9798154639573
+- **Published:** December 2026
+- **Amazon:** [amazon.com/dp/B0HX1DDZV7](https://www.amazon.com/dp/B0HX1DDZV7)
+- **Companion repository:** [github.com/debashish-ghosal-books/ai-for-beginners-vol-1](https://github.com/debashish-ghosal-books/ai-for-beginners-vol-1)
