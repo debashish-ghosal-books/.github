@@ -16,4 +16,6 @@ python3 tools/build.py   # needs Pillow and the Lato fonts
 | `amazon` | needed once `release` is `"out"` |
 | `details` | the bullet lines on the book's page |
 
+**When a picture changes** (a cover, the banner, the author photo): run the build, commit and push, then run the build again and commit and push the README it changes. The second build points each image at the commit that holds it, so GitHub's image cache can't show the old picture. With only one build, the new picture links to `main`, and in the first minutes after a push GitHub can cache the old picture under that link.
+
 **Publish a book:** set `release` to `"out"`, add `amazon`, and add the detail lines (formats, ASIN, ISBN, Amazon link, companion repository). Then run the build and commit everything it changed.

@@ -12,6 +12,7 @@ Needs Pillow and the Lato fonts (looked up in $LATO_DIR or ~/Library/Fonts).
 import hashlib
 import json
 import os
+import subprocess
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -192,8 +193,22 @@ def card(book, ground):
 
 
 def versioned(path):
-    """URL with a content hash, so GitHub's image cache picks up changes."""
-    digest = hashlib.sha1((ROOT / "profile" / path).read_bytes()).hexdigest()[:8]
+    """The image's URL, pinned to the commit that holds this exact file when there is one.
+
+    A commit URL never changes, so GitHub's image cache can't serve an older picture for it.
+    A `main` URL can: for a few minutes after a push, raw.githubusercontent.com may still map
+    `main` to the previous commit, and the old image then stays cached under the new URL
+    (seen 2026-12-20 with the TPM Field Manual card). A file that is new or changed since its
+    last commit gets the `main` URL with a content hash; after committing, run the build again
+    and commit the README so it points at the commit.
+    """
+    rel = f"profile/{path}"
+    data = (ROOT / rel).read_bytes()
+    digest = hashlib.sha1(data).hexdigest()[:8]
+    git = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True).stdout
+    commit = git("log", "-1", "--format=%H", "--", rel).decode().strip()
+    if commit and git("show", f"{commit}:{rel}") == data:
+        return f"https://raw.githubusercontent.com/debashish-ghosal-books/.github/{commit}/{rel}"
     return f"{RAW}/{path}?v={digest}"
 
 
