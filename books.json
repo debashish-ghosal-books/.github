@@ -171,12 +171,12 @@
     {
       "slug": "the-forward-deployed-engineering-field-manual",
       "title": "The Forward Deployed Engineering Field Manual",
-      "subtitle": "Readying Engineers, Their Company, and Their Customers to Take AI from 0 to 1 Together",
+      "subtitle": "How FDEs, AI Vendors, and Customers Get AI into Daily Use and Keep It Running",
       "shelf": "work",
       "release": "2027-01",
       "spine": "#f4ead6",
       "amazon": null,
-      "description": "The Forward Deployed Engineering Field Manual is for engineers moving into forward deployed work, the leaders of the companies that send them, and the sponsors and teams at the customers that receive them. A customer can buy a capable AI product, sit through a good demo, and still have nobody using it in daily work. The book follows one engagement from 0 to 1: what the customer readies before the first day, what the sending company commits, and how the engineer finds the problem, gets the customer to define what correct means, puts a first slice into daily use, says what the system will get wrong, and hands it to a team that runs it without them. Five invented cases show the method, from a bank's loan files to a manufacturer's late supplier shipments, and checklists for the first 90 days give each of the three parties its own list.",
+      "description": "The Forward Deployed Engineering Field Manual is for engineers moving into forward deployed work, the leaders of the companies that send them, and the sponsors and teams at the customers that receive them. A customer can buy a capable AI product, sit through a good demo, and still have nobody using it in daily work. The book follows one engagement from 0 to 1: what the customer readies before the first day, what the sending company commits, and how the engineer finds the problem, gets the customer to define what correct means, puts a first slice into daily use, says what the system will get wrong, and hands it to a team that runs it without them. Three invented stories run from start to finish: one where the customer isn't ready, one where the sending company isn't, and one where the engineer isn't up to the job. Two recover and one fails. Checklists for the first 90 days give each of the three parties its own list.",
       "details": [
         "- **Formats:** Kindle e-book and paperback"
       ]
