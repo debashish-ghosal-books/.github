@@ -15,7 +15,7 @@
 | An IT leader or process owner | [The AI Value Stream Handbook](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-value-stream-handbook.md) | [Out now](https://www.amazon.com/dp/B0HVYR4M87) |
 | Building agent workflows for delivery | [AI Agent Patterns for Software Delivery](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-agent-patterns-for-software-delivery.md) | [Out now](https://www.amazon.com/dp/B0HTKD3K5B) |
 | Leading through layoffs or a reorg | [Leading Through the Cuts](https://github.com/debashish-ghosal-books/.github/blob/main/books/leading-through-the-cuts.md) | [Out now](https://www.amazon.com/dp/B0HV3CL76F) |
-| A TPM or release manager | [The AI-Native Technical Program Manager's Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-native-tpm-field-manual.md) | January 2027 |
+| A TPM or release manager | [The AI-Native Technical Program Manager's Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-native-tpm-field-manual.md) | January 4, 2027 |
 | A forward deployed engineer, or working with one | [The Forward Deployed Engineering Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-forward-deployed-engineering-field-manual.md) | January 2027 |
 | A CTO or CIO starting AI adoption | [The AI Adoption Playbook](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-adoption-playbook.md) | January 2027 |
 | New to AI chat, no tech background | [AI for Beginners, Vol. 1: Just Ask Better](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-1.md) | [Out now](https://www.amazon.com/dp/B0HX1DDZV7) |
@@ -68,7 +68,7 @@
 | [The AI Value Stream Handbook](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-value-stream-handbook.md) | Leaders and teams | [Out now](https://www.amazon.com/dp/B0HVYR4M87) |
 | [AI Agent Patterns for Software Delivery](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-agent-patterns-for-software-delivery.md) | Leaders and teams | [Out now](https://www.amazon.com/dp/B0HTKD3K5B) |
 | [Leading Through the Cuts](https://github.com/debashish-ghosal-books/.github/blob/main/books/leading-through-the-cuts.md) | Leaders and teams | [Out now](https://www.amazon.com/dp/B0HV3CL76F) |
-| [The AI-Native Technical Program Manager's Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-native-tpm-field-manual.md) | Leaders and teams | January 2027 |
+| [The AI-Native Technical Program Manager's Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-native-tpm-field-manual.md) | Leaders and teams | January 4, 2027 |
 | [The Forward Deployed Engineering Field Manual](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-forward-deployed-engineering-field-manual.md) | Leaders and teams | January 2027 |
 | [The AI Adoption Playbook](https://github.com/debashish-ghosal-books/.github/blob/main/books/the-ai-adoption-playbook.md) | Leaders and teams | January 2027 |
 | [AI for Beginners, Vol. 1: Just Ask Better](https://github.com/debashish-ghosal-books/.github/blob/main/books/ai-for-beginners-vol-1.md) | Everyday AI | [Out now](https://www.amazon.com/dp/B0HX1DDZV7) |

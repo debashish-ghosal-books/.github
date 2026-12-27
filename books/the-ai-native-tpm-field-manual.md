@@ -5,7 +5,7 @@
 # The AI-Native Technical Program Manager's Field Manual
 
 > [!IMPORTANT]
-> **Coming in January 2027**
+> **Launching January 4, 2027**
 
 <img src="../profile/covers/the-ai-native-tpm-field-manual.jpg" alt="Cover of The AI-Native Technical Program Manager's Field Manual" width="240" align="right">
 
@@ -13,4 +13,7 @@
 
 AI made the code fast, and the launch still slipped. The AI-Native Technical Program Manager's Field Manual is for the people who have to fix that: technical program managers, program and project managers, release managers, release engineers, and the platform leads who run the build and deploy pipeline. Programs still wait on unsigned specs, other teams' priorities, interface changes, release trains, reviews, and app stores. The book covers those waits before the build and after it, and the release of AI features themselves: prompts, models, evaluations, and the day a provider retires a model. It has 125 numbered plays, each with steps, a worked example, and a prompt for the AI tool your company approves. They include getting a commitment from a team that doesn't report to you, launching one feature across products and time zones, and correcting what an AI mistake has already done to customers. Find the problem in front of you and run one play this week. Each chapter also has scripts for the hard conversations and a field card with a four-week plan. Where a play meets the engineering side of a handoff, it points to the matching play in The AI-Native Engineering Manager's Field Manual.
 
-- **Formats:** Kindle e-book and paperback
+- **Formats:** Kindle e-book and paperback (6 x 9 in, 394 pages)
+- **Paperback ISBN:** 9798157373832
+- **Launch date:** January 4, 2027
+- **Companion repository:** [github.com/debashish-ghosal-books/the-ai-native-tpm-rm-field-manual](https://github.com/debashish-ghosal-books/the-ai-native-tpm-rm-field-manual)

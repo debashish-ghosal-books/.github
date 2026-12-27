@@ -12,6 +12,7 @@ python3 tools/build.py   # needs Pillow and the Lato fonts
 |---|---|
 | `shelf` | `work` or `everyday` |
 | `release` | `"out"`, a month such as `"2027-01"`, or `null` for in the works |
+| `launch_day` | optional day of the month, such as `4`, once the exact date is set; shown in the text, not on the images |
 | `spine` | the cover's main colour, used on the banner shelf |
 | `amazon` | needed once `release` is `"out"` |
 | `details` | the bullet lines on the book's page |

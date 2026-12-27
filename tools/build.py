@@ -66,6 +66,14 @@ def label(book):
     return {"out": "Out now", "works": "In the works"}.get(state(book)) or month_name(book["release"])
 
 
+def launch_date(book):
+    """The exact day when books.json has "launch_day", otherwise the month."""
+    if not book.get("launch_day"):
+        return month_name(book["release"])
+    year, month = book["release"].split("-")
+    return f"{MONTHS[int(month) - 1]} {book['launch_day']}, {year}"
+
+
 def in_order(books):
     """Out now first, then by release month, then in the works."""
     rank = {"out": 0, "dated": 1, "works": 2}
@@ -221,6 +229,8 @@ def save(image, path):
 # ---------- markdown ----------
 
 def linked_status(book):
+    if state(book) == "dated":
+        return launch_date(book)
     return f"[Out now]({book['amazon']})" if state(book) == "out" else label(book)
 
 
@@ -282,7 +292,7 @@ def book_file(book):
 def book_page(book):
     out = [NOTICE, "", f"[Back to all books]({ORG})", "", f"# {book['title']}", ""]
     if state(book) == "dated":
-        out += ["> [!IMPORTANT]", f"> **Coming in {month_name(book['release'])}**", ""]
+        out += ["> [!IMPORTANT]", f"> **{'Launching' if book.get('launch_day') else 'Coming in'} {launch_date(book)}**", ""]
     elif state(book) == "works":
         out += ["> [!NOTE]", "> **In the works**", ""]
     out += [f'<img src="../profile/covers/{book["slug"]}.jpg" alt="Cover of {book["title"].replace(chr(34), "&quot;")}" '
